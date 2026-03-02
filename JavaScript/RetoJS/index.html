@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto de Formulario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <form class="formulario" id="miFormulario">
+            <section class="inputs">
+                <label>Nombre</label>
+                <input type="text" id="nombre" placeholder="Nombre(s)">
+
+                <label>Apellido</label>
+                <input type="text" id="apellido" placeholder="Apellido(s)">
+
+                <p class="pregunta">¿Desea registrarse en el concurso?</p>
+                <div class="radio-group">
+                    <label><input type="radio" name="curso" value="si" id="radioSi"> Sí </label>
+                    <label><input type="radio" name="curso" value="no" id="radioNo"> No </label>
+                </div>
+
+                <small id="errorRadio" class="error"></small>
+
+                <div class="OpcionesExtra" id="opcionesExtra" style="display: none;">
+                    <label><input type="checkbox"> Modalidad 1</label>
+                    <label><input type="checkbox"> Modalidad 2</label>
+                </div>
+
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Email">
+
+                <label>Fecha de nacimiento</label>
+                <input type="date" id="fecha">
+
+                <label>Contraseña</label>
+                <input type="password" id="password" placeholder="************">
+
+                <label>Confirmar contraseña</label>
+                <input type="password" id="confirmPassword" placeholder="************">
+            </section>
+            <button type="submit" id="btnEnviar" disabled>Enviar</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
