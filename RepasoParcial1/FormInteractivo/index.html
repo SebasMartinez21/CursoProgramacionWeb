@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario interactivo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            background: #f0f2f5;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        input,
+        select {
+            width: 300px;
+            padding: 8px 12px;
+            font-size: 15px;
+            border: 2px solid #ccc;
+            border-radius: 6px;
+            transition: border-color 0.3s;
+        }
+
+        /* onFocus: borde azul al entrar */
+        input:focus {
+            outline: none;
+            border-color: #4a90e2;
+        }
+
+        .hint {
+            font-size: 13px;
+            color: #888;
+            margin-top: 4px;
+            min-height: 18px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px 25px;
+            font-size: 16px;
+            background-color: #4a90e2;
+            color: white;
+            border: none;  
+            border-radius: 6    px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #357abd;
+        }
+
+        #resultado {
+            margin-top: 25px;
+            padding: 15px 20px;
+            background: white;
+            border-left: 5px solid #4a90e2;
+            border-radius: 6px;
+            display: none;
+        }
+
+        #resultado h3 {
+            margin-top: 0;
+            color: #4a90e2;
+        }
+
+        #resultado p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Formulario interactivo</h2>
+
+    <!-- NOMBRE -->
+    <div class="form-group">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre"
+            onfocus="alEnfocar('hint-nombre', 'Escribe tu nombre completo')" onblur="alSalir('hint-nombre')">
+        <div class="hint" id="hint-nombre"></div>
+    </div>
+
+    <!-- EMAIL -->
+    <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="ejemplo@correo.com"
+            onfocus="alEnfocar('hint-email', 'Ingresa un email válido')" onblur="alSalir('hint-email')">
+        <div class="hint" id="hint-email"></div>
+    </div>
+
+    <!-- LENGUAJE FAVORITO -->
+    <div class="form-group">
+        <label for="lenguaje">Lenguaje favorito:</label>
+        <select id="lenguaje" onchange="alCambiar()">
+            <option value="">-- Elige uno --</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="Python">Python</option>
+            <option value="Java">Java</option>
+            <option value="C++">C++</option>
+        </select>
+        <div class="hint" id="hint-lenguaje"></div>
+    </div>
+
+    <button onclick="mostrarDatos()">Enviar</button>
+
+    <!-- RESULTADO FINAL -->
+    <div id="resultado">
+        <h3>Datos ingresados:</h3>
+        <p><strong>Nombre:</strong> <span id="res-nombre"></span></p>
+        <p><strong>Email:</strong> <span id="res-email"></span></p>
+        <p><strong>Lenguaje:</strong> <span id="res-lenguaje"></span></p>
+    </div>
+
+    <script>
+        // onFocus: mensaje de ayuda al entrar al campo
+        function alEnfocar(hintId, mensaje) {
+            document.getElementById(hintId).textContent = mensaje;
+        }
+
+        // onBlur (onFocusOut): limpia el mensaje al salir del campo
+        function alSalir(hintId) {
+            document.getElementById(hintId).textContent = "";
+        }
+
+        // onChange: muestra el lenguaje elegido debajo del select
+        function alCambiar() {
+            let select = document.getElementById("lenguaje");
+            let texto = select.options[select.selectedIndex].text;
+            let hint = document.getElementById("hint-lenguaje");
+
+            if (select.value !== "") {
+                hint.textContent = "Elegiste: " + texto;
+            } else {
+                hint.textContent = "";
+            }
+        }
+
+        // onClick: muestra todos los datos al presionar Enviar
+        function mostrarDatos() {
+            let nombre = document.getElementById("nombre").value;
+            let email = document.getElementById("email").value;
+            let lenguaje = document.getElementById("lenguaje").value;
+
+            if (!nombre || !email || !lenguaje) {
+                alert("Por favor completa todos los campos.");
+                return;
+            }
+
+            document.getElementById("res-nombre").textContent = nombre;
+            document.getElementById("res-email").textContent = email;
+            document.getElementById("res-lenguaje").textContent = lenguaje;
+
+            document.getElementById("resultado").style.display = "block";
+        }
+    </script>
+
+</body>
+
+</html>

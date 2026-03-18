@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cristiano Ronaldo</title>
+    <meta name="description" content="Página web sobre Cristiano Ronaldo">
+    <meta name="author" content="Jhoan">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">~~CR7~~</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#biografia">Biografía</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#clubes">Clubes</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Opciones
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#logros">Logros</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link disabled" aria-disabled="true">Contacto</a>
+                            </li>
+                        </ul>
+                        <form class="d-flex" role="search">
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                            <button class="btn btn-outline-success" type="submit">Search</button>
+                        </form>
+                    </div>
+                </div>
+                <!--
+                    <ul>
+                        <li><a href="#biografia">Biografía</a></li>
+                        <li><a href="#clubes">Clubes</a></li>
+                        <li><a href="#logros">Logros</a></li>
+                    </ul>
+                -->
+            </nav>
+            <h1>Cristiano Ronaldo</h1>
+        </header>
+
+        <main>
+            <div class="row align-items-center">
+                <div class="col-8">
+                    <section id="biografia">
+                        <h2>Biografía</h2>
+                        <p>
+                            <strong>Cristiano Ronaldo dos Santos Aveiro</strong> nació el
+                            <time datetime="1985-02-05">5 de febrero de 1985</time> en
+                            <em>Funchal, Madeira, Portugal</em>.
+                        </p>
+                        <p>
+                            Es considerado uno de los mejores futbolistas de la historia gracias a su
+                            disciplina, talento y mentalidad competitiva.
+                        </p>
+                        <p>
+                            Inspiración de jovenes y deportistas a nivel global, dando un gran ejemplo de disciplina
+                            y esfuerzo continuo sin descanso.
+                        </p>
+                        <big><u><strong>Demostrando que la disciplina supera al talento</strong></u></big>
+                    </section>
+                </div>
+                <div class="alinear-items col-4">
+                    <img src="cr7.webp" class="rounded mx-auto d-block alt="El bicho en el Al-Nassr" width="300">
+                </div>
+            </div>
+
+            <div class="text-center" style="margin: 10px;">
+                <img src="copaCr7.webp" class="img-fluid" alt="...">
+            </div>
+
+            <div class="row">
+                <div class="col">
+                    <h2>⚜️Clubes en los que ha jugado⚜️</h2>
+                    <table class="alinear-items table " id="clubes">
+                        <thead class="table-danger">
+                            <tr>
+                                <th>#</th>
+                                <th>Clubes</th>
+                                <th>Titulos en el club</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Sporting de Lisboa </td>
+                                <td>1</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Manchester United</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Real Madrid</td>
+                                <td>16</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>Juventus</td>
+                                <td>5</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>Al-Nassr</td>
+                                <td>1</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="alinear-items col">
+                    <h2>🔱Logros destacados🔱</h2>
+                    <div class="row align-items-center"> 
+                        <table class="table-borderless" id="logros">
+                            <thead>
+                                <tr>
+                                    <th>Logros destacados</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>5 balones de Oro</td></tr>
+                                <tr><td>Máximo goleador de la UEFA Champions League</td></tr>
+                                <tr><td>Campeón de la Eurocopa 2016</td></tr>
+                                <tr><td>Campeón de la Nations League</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <article>
+                <h3>Curiosidades</h3>
+                <p>
+                    Cristiano Ronaldo es conocido por su famoso grito de celebración
+                    <q>¡Siuuu!</q> y por su estricto cuidado físico.
+                </p>
+            </article>
+
+            <aside>
+                <h4>Dato rápido</h4>
+                <p>
+                    Ha marcado más de <mark>960 goles</mark> en su carrera profesional.
+                </p>
+            </aside>
+
+            <div>
+                <a href="https://www.instagram.com/cristiano/feed/?hl=es">Instagram del verdadero GOAT</a>
+            </div>
+
+            <label for="">Correo</label>
+            <input type="email" name="" id="">
+            <br>
+            <label for="">Color</label>
+            <input type="color" name="" id="">
+
+            <hr>
+
+        </main>
+
+        <footer>
+            <p><u>Página creada en HTML con Bootstrap5</u></p>
+            <address>
+                Elaborado por Sebastián <br>
+                Programación con Tecnologías Web
+            </address>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

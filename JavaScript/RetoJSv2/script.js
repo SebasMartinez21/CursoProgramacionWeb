@@ -29,6 +29,32 @@ function validarSiNo(){
     }
 }
 
+function validarError(){
+    let valido = true;
+    let boton = document.getElementById("btnEnviar");
+    let radios = document.getElementsByName("concurso");
+    let error = document.getElementById("errorRadio");
+    let seleccionado = false;
+
+    for(radio of radios){
+        if(radio.checked)
+            seleccionado = true;
+    }
+
+    if(!seleccionado){
+        error.textContent = "Debe seleccionar una opción";
+        valido = false;
+    }else{
+        error.textContent = "";
+    }
+
+    if (valido){
+        boton.disabled = false;
+    }else{
+        boton.disabled = true;
+    }
+}
+
 function validarCorreo(){
     let boton = document.getElementById("btnEnviar")
     let correo = document.getElementById("email").value.trim();
@@ -61,6 +87,9 @@ function confirmarPasswords(){
     let p2 = confirmPass.value;
 
     if(p1 === "" && p2 === ""){
+        password.classList.remove("valido", "invalido");
+        confirmPassword.classList.remove("valido", "invalido");
+    }else if(p1.length > 0 && p2 === ""){
         password.classList.remove("valido", "invalido");
         confirmPassword.classList.remove("valido", "invalido");
     }else if(p1 === p2){
